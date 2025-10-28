@@ -23,11 +23,34 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
         }}
       />
+      
+      <Tabs.Screen
+        name="search"
+        options={{
+          title: 'Ara',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="magnifyingglass" color={color} />,
+        }}
+      />
+      
+      <Tabs.Screen
+        name="favorite"
+        options={{
+          title: 'Favori',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="heart" color={color} />,
+        }}
+      />
       <Tabs.Screen
         name="explore"
         options={{
-          title: 'Explore',
+          title: 'Keşfet',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="bag"
+        options={{
+          title: 'Sepet',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="bag" color={color} />,
         }}
       />
     </Tabs>
